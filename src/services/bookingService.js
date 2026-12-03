@@ -2,7 +2,7 @@
 // Today it points at the demo mock. Later, point it at a real HTTP adapter
 // that exposes the same four functions.
 
-import * as api from './mock/mockBookingApi';
+import * as api from './mockBookingApi';
 
 export const checkAvailability = (params) => api.checkAvailability(params);
 export const createBooking = (payload) => api.createBooking(payload);

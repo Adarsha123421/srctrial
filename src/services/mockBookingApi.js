@@ -2,10 +2,10 @@
 // Nothing here is real. When the real backend exists, write a matching file
 // (e.g. services/http/httpBookingApi.js) and switch it in services/bookingService.js.
 
-import { ROOMS } from '../../data/hotelData';
-import { BOOKING_MODE, BOOKING_MODES, BOOKING_ID_PREFIX, TAX_RATE } from '../../config/bookingConfig';
-import { BOOKING_STATUS } from '../../config/bookingStatus';
-import { nightsBetween } from '../../utils/dates';
+import { ROOMS } from '../data/hotelData';
+import { BOOKING_MODE, BOOKING_MODES, BOOKING_ID_PREFIX, TAX_RATE } from '../config/bookingConfig';
+import { BOOKING_STATUS } from '../config/bookingStatus';
+import { nightsBetween } from '../utils/dates';
 
 const STORAGE_KEY = 'mayurvan_demo_bookings';
 const LATENCY_MS = 600;
